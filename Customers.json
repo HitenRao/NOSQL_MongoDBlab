@@ -1,0 +1,8 @@
+[
+  { "Cust_id": "C01", "Acc_Bal": 1500, "Acc_Type": "Z" },
+  { "Cust_id": "C01", "Acc_Bal": 800,  "Acc_Type": "Z" },
+  { "Cust_id": "C02", "Acc_Bal": 1000, "Acc_Type": "Z" },
+  { "Cust_id": "C03", "Acc_Bal": 2500, "Acc_Type": "S" },
+  { "Cust_id": "C04", "Acc_Bal": 3000, "Acc_Type": "Z" },
+  { "Cust_id": "C04", "Acc_Bal": 400,  "Acc_Type": "S" }
+]

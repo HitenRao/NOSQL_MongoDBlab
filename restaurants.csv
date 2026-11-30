@@ -1,0 +1,11 @@
+restaurant_id,name,borough,cuisine,building,street,zipcode,coord_lon,coord_lat,latest_grade,latest_score
+30075445,Morris Park Bake Shop,Bronx,Bakery,1007,Morris Park Ave,10462,-73.856077,40.848447,A,2
+30112340,Wendy's,Brooklyn,Hamburgers,469,Flatbush Avenue,11225,-73.961704,40.662942,A,8
+30191841,Dj Reynolds Pub And Restaurant,Manhattan,Irish,351,West 57 Street,10019,-73.985135,40.767692,A,2
+40356018,Riviera Caterer,Brooklyn,American,2780,Stillwell Avenue,11224,-73.982419,40.579505,A,5
+40356068,Tov Kosher Kitchen,Queens,Jewish/Kosher,97-22,63 Road,11374,-73.860115,40.731173,Z,20
+40356151,Brunos On The Boulevard,Queens,American,8825,Astoria Boulevard,11369,-73.880382,40.764312,Z,38
+40356442,Kosher Island,Staten Island,Jewish/Kosher,2206,Victory Boulevard,10314,-74.137728,40.611957,A,9
+40356483,Wilken'S Fine Food,Brooklyn,Delicatessen,7114,Avenue U,11234,-73.90685,40.619903,A,10
+40356649,Regina Caterers,Brooklyn,American,6409,11 Avenue,11219,-74.005288,40.628886,A,12
+40356731,Taste The Tropics Ice Cream,Brooklyn,"Ice Cream, Gelato, Yogurt, Ices",1839,Nostrand Avenue,11226,-73.94826,40.640827,A,12
